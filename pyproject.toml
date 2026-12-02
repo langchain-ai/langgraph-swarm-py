@@ -12,7 +12,7 @@ authors = [
 license = "MIT"
 license-files = ["LICENSE"]
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["langchain>=1,<2", "langchain-core>=1,<2", "langgraph>=1,<2"]
 
 [dependency-groups]
@@ -33,7 +33,7 @@ python_functions = ["test_*"]
 
 [tool.ruff]
 line-length = 88
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["ALL"]

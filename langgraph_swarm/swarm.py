@@ -1,11 +1,11 @@
 from types import UnionType
-from typing import Literal, Union, cast, get_args, get_origin
+from typing import Any, Literal, Union, cast, get_args, get_origin
 from warnings import warn
 
 from langgraph._internal._typing import DeprecatedKwargs
 from langgraph.graph import START, MessagesState, StateGraph
 from langgraph.pregel import Pregel
-from typing_extensions import Any, TypeVar, Unpack
+from typing_extensions import TypeVar, Unpack
 
 from langgraph_swarm.handoff import get_handoff_destinations
 
